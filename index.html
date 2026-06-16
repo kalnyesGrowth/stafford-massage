@@ -77,15 +77,15 @@
     html, body { overflow-x: hidden; scroll-behavior: smooth; }
 
     :root {
-      --gold:    #c9a96e;
-      --gold-lt: #e8d5aa;
-      --gold-dark: #a8864e;
+      --gold:    #6fbcbe;
+      --gold-lt: #a5d3d5;
+      --gold-dark: #4c8381;
       --dark:    #0d0d0d;
       --dark2:   #141414;
       --dark3:   #1c1c1c;
       --dark4:   #111111;
       --card:    rgba(255,255,255,0.05);
-      --card-border: rgba(201,169,110,0.2);
+      --card-border: rgba(111,188,190,0.2);
       --text:    #f0ece4;
       --muted:   rgba(240,236,228,0.6);
       --white:   #ffffff;
@@ -214,7 +214,7 @@
     }
     .hero-badge {
       display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(201,169,110,0.12);
+      background: rgba(111,188,190,0.12);
       border: none;
       border-radius: 20px;
       padding: 6px 18px;
@@ -258,7 +258,7 @@
     }
     .btn-primary:hover { background: var(--gold-lt); transform: translateY(-1px); }
     .btn-ghost {
-      border: 1px solid rgba(201,169,110,0.5);
+      border: 1px solid rgba(111,188,190,0.5);
       color: var(--gold);
       padding: 14px 32px;
       border-radius: 4px;
@@ -273,11 +273,11 @@
       background: transparent;
       cursor: pointer;
     }
-    .btn-ghost:hover { background: rgba(201,169,110,0.1); border-color: var(--gold); }
+    .btn-ghost:hover { background: rgba(111,188,190,0.1); border-color: var(--gold); }
     .hero-stats {
       display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
       padding-top: 32px;
-      border-top: 1px solid rgba(201,169,110,0.15);
+      border-top: 1px solid rgba(111,188,190,0.15);
     }
     .stat { text-align: center; }
     .stat-num { font-family: var(--font-heading); font-size: var(--text-3xl); font-weight: 700; color: var(--gold); line-height: 1; }
@@ -287,7 +287,7 @@
        MARQUEE
     ========================================= */
     .marquee-wrap {
-      background: rgba(201,169,110,0.08);
+      background: rgba(111,188,190,0.08);
       border-top: 1px solid var(--card-border);
       border-bottom: 1px solid var(--card-border);
       overflow: hidden;
@@ -337,8 +337,8 @@
     }
     .trust-icon {
       width: 44px; height: 44px;
-      background: rgba(201,169,110,0.1);
-      border: 1px solid rgba(201,169,110,0.25);
+      background: rgba(111,188,190,0.1);
+      border: 1px solid rgba(111,188,190,0.25);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       flex-shrink: 0;
@@ -416,12 +416,12 @@
       opacity: 0;
       transition: opacity 0.3s;
     }
-    .service-card:hover { border-color: rgba(201,169,110,0.4); transform: translateY(-3px); }
+    .service-card:hover { border-color: rgba(111,188,190,0.4); transform: translateY(-3px); }
     .service-card:hover::before { opacity: 1; }
     .service-icon {
       width: 52px; height: 52px;
-      background: rgba(201,169,110,0.1);
-      border: 1px solid rgba(201,169,110,0.25);
+      background: rgba(111,188,190,0.1);
+      border: 1px solid rgba(111,188,190,0.25);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       margin-bottom: 20px;
@@ -456,7 +456,7 @@
       position: absolute;
       left: 15px; top: 0; bottom: 0;
       width: 2px;
-      background: rgba(201,169,110,0.15);
+      background: rgba(111,188,190,0.15);
     }
     .timeline-line {
       position: absolute;
@@ -481,14 +481,14 @@
       width: 12px; height: 12px;
       border-radius: 50%;
       background: var(--dark);
-      border: 2px solid rgba(201,169,110,0.3);
+      border: 2px solid rgba(111,188,190,0.3);
       z-index: 2;
       transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
     }
     .timeline-step.active::before {
       border-color: var(--gold);
       background: var(--gold);
-      box-shadow: 0 0 12px rgba(201,169,110,0.4);
+      box-shadow: 0 0 12px rgba(111,188,190,0.4);
     }
     .timeline-num {
       font-family: var(--font-body);
@@ -533,7 +533,7 @@
     }
     .package-card.featured {
       border-color: var(--gold);
-      background: rgba(201,169,110,0.06);
+      background: rgba(111,188,190,0.06);
     }
     .package-card:hover { transform: translateY(-3px); }
     .pkg-badge {
@@ -596,8 +596,8 @@
     .team-avatar {
       width: 72px; height: 72px;
       margin: 0 auto 16px;
-      background: rgba(201,169,110,0.12);
-      border: 2px solid rgba(201,169,110,0.3);
+      background: rgba(111,188,190,0.12);
+      border: 2px solid rgba(111,188,190,0.3);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       font-family: var(--font-heading);
@@ -642,8 +642,8 @@
     .amenity-icon {
       width: 56px; height: 56px;
       margin: 0 auto 16px;
-      background: rgba(201,169,110,0.1);
-      border: 1px solid rgba(201,169,110,0.25);
+      background: rgba(111,188,190,0.1);
+      border: 1px solid rgba(111,188,190,0.25);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
     }
@@ -681,7 +681,7 @@
     }
     .membership-card.featured {
       border-color: var(--gold);
-      background: rgba(201,169,110,0.06);
+      background: rgba(111,188,190,0.06);
     }
     .membership-card:hover { transform: translateY(-3px); }
     .mem-tier {
@@ -733,7 +733,7 @@
       font-family: var(--font-heading);
       font-size: var(--text-4xl);
       font-weight: 700;
-      color: rgba(201,169,110,0.18);
+      color: rgba(111,188,190,0.18);
       line-height: 1;
       flex-shrink: 0;
       min-width: 44px;
@@ -834,7 +834,7 @@
       margin-top: 40px;
       text-align: center;
       padding: 28px;
-      background: rgba(201,169,110,0.06);
+      background: rgba(111,188,190,0.06);
       border: 1px solid var(--card-border);
       border-radius: 8px;
     }
@@ -867,7 +867,7 @@
       border-radius: 12px;
       overflow: hidden;
       aspect-ratio: 16/10;
-      background: linear-gradient(135deg, rgba(201,169,110,0.15) 0%, rgba(201,169,110,0.05) 100%);
+      background: linear-gradient(135deg, rgba(111,188,190,0.15) 0%, rgba(111,188,190,0.05) 100%);
       border: 1px solid var(--card-border);
       display: flex;
       align-items: center;
@@ -933,7 +933,7 @@
     @media (max-width: 768px) { .location-grid { grid-template-columns: 1fr; gap: 36px; } }
     .hours-table { width: 100%; border-collapse: collapse; }
     .hours-table tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
-    .hours-table tr.today { background: rgba(201,169,110,0.08); }
+    .hours-table tr.today { background: rgba(111,188,190,0.08); }
     .hours-table tr.today td { color: var(--gold); }
     .hours-table td { padding: 11px 0; font-family: var(--font-body); font-size: var(--text-sm); }
     .hours-table td:first-child { color: var(--muted); }
@@ -989,7 +989,7 @@
       overflow: hidden;
       transition: border-color 0.3s;
     }
-    .blog-card:hover { border-color: rgba(201,169,110,0.4); }
+    .blog-card:hover { border-color: rgba(111,188,190,0.4); }
     .blog-img {
       height: 180px;
       background-size: cover;
@@ -1048,7 +1048,7 @@
        CTA BANNER
     ========================================= */
     .cta-banner {
-      background: linear-gradient(135deg, rgba(201,169,110,0.12) 0%, rgba(201,169,110,0.05) 100%);
+      background: linear-gradient(135deg, rgba(111,188,190,0.12) 0%, rgba(111,188,190,0.05) 100%);
       border-top: 1px solid var(--card-border);
       border-bottom: 1px solid var(--card-border);
       padding: 70px 20px;
@@ -1126,7 +1126,7 @@
       max-width: 50%;
     }
     .ms-call { background: var(--gold); color: var(--dark); }
-    .ms-dir { border: 1px solid rgba(201,169,110,0.5); color: var(--gold); }
+    .ms-dir { border: 1px solid rgba(111,188,190,0.5); color: var(--gold); }
     @media (max-width: 768px) {
       .mobile-sticky { display: flex; }
       body { padding-bottom: 76px; }
@@ -1187,8 +1187,8 @@
     .popup-icon {
       width: 60px; height: 60px;
       margin: 0 auto 20px;
-      background: rgba(201,169,110,0.12);
-      border: 1px solid rgba(201,169,110,0.3);
+      background: rgba(111,188,190,0.12);
+      border: 1px solid rgba(111,188,190,0.3);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
     }
