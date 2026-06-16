@@ -17,14 +17,14 @@
   <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&f[]=general-sans@300,400,500,600,700&display=swap" rel="stylesheet">
 
   <!-- OG / Social -->
-  <meta property="og:image" content="https://images.pexels.com/photos/3188440/pexels-photo-3188440.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1">
+  <meta property="og:image" content="https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://staffordvamassage.com/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stafford Massage &amp; Healing Arts | Stafford VA's #1 Wellness Center">
   <meta name="twitter:description" content="Advanced massage therapy, organic facials, infrared sauna &amp; holistic healing at 385 Garrisonville Rd, Stafford VA. 4.8 stars, 323+ reviews.">
-  <meta name="twitter:image" content="https://images.pexels.com/photos/3188440/pexels-photo-3188440.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1">
+  <meta name="twitter:image" content="https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1">
 
   <script type="application/ld+json">
   {
@@ -202,7 +202,7 @@
     }
     .hero-poster {
       position: absolute; inset: 0;
-      background: url('https://images.pexels.com/photos/3188440/pexels-photo-3188440.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1') center/cover no-repeat;
+      background: url('https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1') center/cover no-repeat;
       z-index: 0;
       opacity: 1;
       transition: opacity 0.8s ease;
@@ -359,7 +359,7 @@
        SECTION SHARED
     ========================================= */
     section { padding: 90px 20px; }
-    .container { max-width: 1100px; margin: 0 auto; }
+    .container { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
     .section-tag {
       font-family: var(--font-body);
       font-size: var(--text-xs);
@@ -445,6 +445,13 @@
     #process {
       background: var(--dark);
       position: relative;
+      overflow: hidden;
+    }
+    #process::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3985311/pexels-photo-3985311.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
     }
     .timeline {
       position: relative;
@@ -657,6 +664,14 @@
     ========================================= */
     #membership {
       background: var(--dark3);
+      position: relative;
+      overflow: hidden;
+    }
+    #membership::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/5240677/pexels-photo-5240677.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
     }
     .membership-grid {
       display: grid;
@@ -705,7 +720,17 @@
     /* =========================================
        WHY US
     ========================================= */
-    #why { background: var(--dark); }
+    #why {
+      background: var(--dark);
+      position: relative;
+      overflow: hidden;
+    }
+    #why::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
+    }
     .why-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -730,6 +755,14 @@
     #gallery {
       background: var(--dark2);
       padding: 90px 20px 70px;
+      position: relative;
+      overflow: hidden;
+    }
+    #gallery::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3865676/pexels-photo-3865676.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.03;
     }
     .gallery-grid {
       display: grid;
@@ -824,6 +857,12 @@
       position: relative;
       overflow: hidden;
     }
+    #giftcards::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
+    }
     .gift-wrap {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -882,7 +921,17 @@
     /* =========================================
        HOURS & LOCATION
     ========================================= */
-    #location { background: var(--dark2); }
+    #location {
+      background: var(--dark2);
+      position: relative;
+      overflow: hidden;
+    }
+    #location::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3760262/pexels-photo-3760262.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
+    }
     .location-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -925,7 +974,17 @@
     /* =========================================
        BLOG
     ========================================= */
-    #blog { background: var(--dark); }
+    #blog {
+      background: var(--dark);
+      position: relative;
+      overflow: hidden;
+    }
+    #blog::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/3764568/pexels-photo-3764568.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
+    }
     .blog-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -958,7 +1017,17 @@
     /* =========================================
        FAQ
     ========================================= */
-    #faq { background: var(--dark3); }
+    #faq {
+      background: var(--dark3);
+      position: relative;
+      overflow: hidden;
+    }
+    #faq::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('https://images.pexels.com/photos/4056535/pexels-photo-4056535.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover no-repeat;
+      opacity: 0.04;
+    }
     .faq-list { max-width: 760px; margin: 0 auto; }
     .faq-item { border-bottom: 1px solid rgba(255,255,255,0.07); }
     .faq-q {
@@ -1237,7 +1306,7 @@
   <!-- ===== SECTION 1: HERO ===== -->
   <section class="hero">
     <div class="hero-video-wrap">
-      <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/photos/3188440/pexels-photo-3188440.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1" aria-hidden="true">
+      <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1" aria-hidden="true">
       </video>
     </div>
     <div class="hero-poster" id="hero-poster"></div>
@@ -1737,7 +1806,7 @@
       <h2 class="section-title reveal">Inside the <em>Studio</em></h2>
       <p class="section-sub reveal">A glimpse of the environment designed for your healing.</p>
       <div class="gallery-grid reveal">
-        <div class="gallery-item"><img src="https://images.pexels.com/photos/3188440/pexels-photo-3188440.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="Spa candles and stones" loading="lazy" width="600" height="600"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/3865695/pexels-photo-3865695.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="Essential oils, candles, and eucalyptus" loading="lazy" width="600" height="600"></div>
         <div class="gallery-item"><img src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="Wellness center interior" loading="lazy" width="600" height="600"></div>
         <div class="gallery-item"><img src="https://images.pexels.com/photos/3757952/pexels-photo-3757952.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="Massage therapy setup" loading="lazy" width="600" height="600"></div>
         <div class="gallery-item"><img src="https://images.pexels.com/photos/3865676/pexels-photo-3865676.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="Professional massage session" loading="lazy" width="600" height="600"></div>
@@ -2270,7 +2339,7 @@
         var v = document.getElementById('hero-video');
         if (v) {
           var src = document.createElement('source');
-          src.src = 'https://videos.pexels.com/video-files/3327312/3327312-hd_1920_1080_30fps.mp4';
+          src.src = 'https://videos.pexels.com/video-files/6629717/6629717-hd_2048_1080_25fps.mp4';
           src.type = 'video/mp4';
           v.appendChild(src);
           v.load();
